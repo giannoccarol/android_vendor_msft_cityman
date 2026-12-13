@@ -94,5 +94,5 @@ the front VS6955 module from the device tree (`camera-sensors/vs6955`).
   thermal-engine profiles reach a real daemon.
 - **LineageOS** and **TheMuppets**: reference vendor trees.
 - **Lorenzo Giannoccaro** (giannoccarol): reverse engineering of the Lumia
-  950 XL Windows camera calibration (DCC) behind the rear lens shading and
+  950 XL camera module calibration (DCC) behind the rear lens shading and
   denoise changes, and the colour A/B tests on the phone.
